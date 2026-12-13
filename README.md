@@ -56,6 +56,15 @@ and saved the brief to `notes/`. The agent raises the per-run timeout
 to 600 seconds because the default 90 seconds is not enough for a
 three-tool workflow on a free-tier model.
 
+## Submission notes
+
+- [SDK workflow](docs/SDK_WORKFLOW.md): how one run flows through
+  the OpenMinion SDK.
+- [Building Blocks Tested](docs/BUILDING_BLOCKS_TESTED.md): tool
+  use, permissions, and sessions, including the rough edges found.
+- [What We Learned](docs/WHAT_WE_LEARNED.md): actionable feedback
+  from building WebBrief.
+
 ## Known limits
 
 Free-tier model quality varies; briefs can occasionally include a
